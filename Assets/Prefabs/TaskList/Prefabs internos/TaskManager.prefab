@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2809522922047607999
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3251091437248144882}
+  - component: {fileID: 2611008294589468897}
+  m_Layer: 0
+  m_Name: TaskManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3251091437248144882
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2809522922047607999}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2611008294589468897
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2809522922047607999}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccafb05a55f66414e9f7e5518c5ed3ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hideShowButton: {fileID: 1368730897177341469, guid: b845197012c91024db0ef13d233b9288,
+    type: 3}
+  task:
+  - {fileID: 11400000, guid: ab1051a63347ca4418804d3467401003, type: 2}
+  manual: 0
+  uncheckedCB: {fileID: 2800000, guid: 59fb73092cf8709478a4ce980fb83efa, type: 3}
+  checkedCB: {fileID: 2800000, guid: cbd0e0c55b35e3044bc5322b826a75bb, type: 3}
+  taskTest: []
+  arrowNext: {fileID: 2003159638883785330, guid: caf5decd762ea7847929c87b5f8b9d95,
+    type: 3}
+  arrowPrev: {fileID: 5041225316577767296, guid: fc729379d7569414dbe8c2fa534592a1,
+    type: 3}
+  paperInstantiator: {fileID: 4457853186162892569, guid: ef88c1d559cad6f458e2274569f137f5,
+    type: 3}
+  pageManager: {fileID: 1568973709510761141, guid: 70914a91ea34d3e4aa7c6e83b1d16a1d,
+    type: 3}
+  curve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 2
+      outSlope: 2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  pageCount: {fileID: 5121667440954261364, guid: dcfde4bb981d16a47802d360bc5a5184,
+    type: 3}

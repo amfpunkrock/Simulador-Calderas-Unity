@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4713cc94b3610f24ba2fe16edb55cde6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - puerta: {instanceID: 0}
+  - fuente: {fileID: 11400000, guid: b7993fd4e2408514183e792318bbcea8, type: 2}
+  - taskValidator: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

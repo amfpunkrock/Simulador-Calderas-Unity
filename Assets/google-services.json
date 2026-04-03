@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "30065753393",
+    "firebase_url": "https://simuladorcaldera-default-rtdb.firebaseio.com",
+    "project_id": "simuladorcaldera",
+    "storage_bucket": "simuladorcaldera.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30065753393:android:5fdaf9b4da84c5d6ff0410",
+        "android_client_info": {
+          "package_name": "com.UnityTechnologies.com.unity.template.urp.blank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4Zx4RzBQNDW9x9SzIrLWLQihAJ8T2NLk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
